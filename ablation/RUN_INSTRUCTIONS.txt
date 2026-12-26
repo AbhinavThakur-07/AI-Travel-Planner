@@ -1,0 +1,24 @@
+STRUCTURED ABLATION V2 — 3500 TOKEN RERUN
+
+Why:
+The old ablation used max_tokens=2200 while the live app uses 3500.
+This script reruns ONLY the structured condition with 3500 tokens.
+
+It does NOT overwrite:
+- old ablation_generations.csv/json
+- existing unstructured results
+
+New outputs:
+- outputs/ablation_structured_v2_3500.csv
+- outputs/ablation_structured_v2_3500.json
+
+Run from the project's ablation folder:
+    python run_ablation_structured_v2_3500.py
+
+If you stop because of a 429, run the SAME command again later.
+The V2 output is resume-safe.
+
+After it finishes, do NOT run evaluate_ablation.py on the old mixed file.
+The corrected structured results need to be paired with the existing
+unstructured cases and rescored using the same evaluator before the final
+statistics are calculated.

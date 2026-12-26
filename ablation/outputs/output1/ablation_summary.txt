@@ -1,0 +1,53 @@
+GPT-OSS 20B PAIRED ABLATION RESULTS
+============================================================
+Paired cases: 33
+
+coverage_score
+------------------------------------------------------------
+Structured mean:   75.76
+Unstructured mean: 17.10
+Mean paired diff:  58.66
+95% CI of diff:    [51.25, 66.06]
+Paired t-test:     t=16.136, p=6.26855e-17
+Wilcoxon:          W=0.0, p=5.2915e-07
+Cohen's dz:        2.809
+
+budget_match_score
+------------------------------------------------------------
+Structured mean:   38.38
+Unstructured mean: 40.66
+Mean paired diff:  -2.27
+95% CI of diff:    [-9.10, 4.55]
+Paired t-test:     t=-0.679, p=0.502076
+Wilcoxon:          W=35.0, p=0.456962
+Cohen's dz:        -0.118
+
+interest_match_score
+------------------------------------------------------------
+Structured mean:   86.36
+Unstructured mean: 96.97
+Mean paired diff:  -10.61
+95% CI of diff:    [-20.27, -0.94]
+Paired t-test:     t=-2.235, p=0.0325506
+Wilcoxon:          W=4.0, p=0.0348085
+Cohen's dz:        -0.389
+
+readability_score
+------------------------------------------------------------
+Structured mean:   83.08
+Unstructured mean: 74.10
+Mean paired diff:  8.98
+95% CI of diff:    [-1.98, 19.95]
+Paired t-test:     t=1.669, p=0.104785
+Wilcoxon:          W=246.0, p=0.736433
+Cohen's dz:        0.291
+
+overall_quality_score_ablation
+------------------------------------------------------------
+Structured mean:   75.14
+Unstructured mean: 58.77
+Mean paired diff:  16.37
+95% CI of diff:    [11.98, 20.76]
+Paired t-test:     t=7.593, p=1.1935e-08
+Wilcoxon:          W=18.0, p=5.89062e-08
+Cohen's dz:        1.322

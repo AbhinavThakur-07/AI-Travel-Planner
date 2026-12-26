@@ -1,0 +1,35 @@
+﻿id,destination,canonical_destination,duration_days,budget,travel_style,accommodation,interests,travel_pace
+34,Kyoto,"京都市, 京都府, 日本",3,Luxury,Friends,Hotel,"Food, Nightlife, Photography",Balanced
+33,Sydney,"Sydney, New South Wales, Australia",6,Luxury,Solo,Resort,"Adventure, Nature",Relaxed
+32,New york,"New York, United States",5,Mid-range,Friends,Hotel,"Culture, Nightlife",Packed
+31,london,"Greater London, England, United Kingdom",5,Luxury,Family,Hotel,"Culture, Shopping",Balanced
+30,istanbul,"İstanbul, Fatih, İstanbul, Marmara Bölgesi, 34122, Türkiye",4,Mid-range,Friends,Hotel,"Culture, Food",Balanced
+29,Male maldives,"މާލެ, ދިވެހިރާއްޖެ",5,Luxury,Couple,Hotel,"Nature, Photography",Relaxed
+28,Kathmandu,"काठमाडौँ महानगरपालिका, काठमाडौं जिल्ला, बागमती प्रदेश, नेपाल",4,Low,Solo,Hotel,"Adventure, Culture",Packed
+27,singapore,Singapore,4,Mid-range,Family,Hotel,"Shopping, Food",Balanced
+26,Dubai,"دبي, الإمارات العربية المتحدة",4,Luxury,Family,Hotel,"Shopping, Adventure",Packed
+25,Tokyo,"東京都, 日本",5,Mid-range,Solo,Hotel,"Culture, Food",Balanced
+24,Paris,"Paris, Île-de-France, France métropolitaine, France",5,Luxury,Couple,Hotel,"Culture, Shopping",Balanced
+23,Bangkok,"กรุงเทพมหานคร, ประเทศไทย",4,Low,Friends,Hotel,"Nightlife, Food",Packed
+22,Bali,"Bali, Indonesia",6,Luxury,Couple,Hotel,"Nightlife, Nature",Relaxed
+21,Gulmarg,"Gulmarg, Tangmarg, Baramulla, Jammu and Kashmir, 193403, India",4,Luxury,Couple,Resort,"Nature, Adventure",Packed
+20,Rann of kutch,"Rann of Kutch, Gujarat, India",3,Mid-range,Family,Hotel,"Food, Culture, Nature",Balanced
+19,Agra,"Agra, Uttar Pradesh, 280001, India",2,Low,Friends,Hotel,"Photography, Food, Culture",Packed
+18,Andman Islands,"South Andaman Island, Ferrargunj, South Andaman, Andaman and Nicobar Islands, India",5,Luxury,Couple,Hotel,"Nature, Adventure, Photography",Relaxed
+17,Mysore,"Mysuru, Mysuru taluk, Mysuru District, Karnataka, 570001, India",3,Mid-range,Family,Hotel,"Culture, Shopping",Balanced
+16,Varanasi,"Varanasi, Sadar, Varanasi, Uttar Pradesh, 221001, India",2,Low,Solo,Hotel,"Culture, Photography",Relaxed
+15,Hampi,"Hampi, Hosapete taluk, Vijayanagara, Karnataka, 583239, India",3,Mid-range,Friends,Hotel,"Culture, Photography",Balanced
+14,Pondicherry,"Puducherry, India",3,Low,Friends,Hotel,"Culture, Food",Balanced
+13,Darjeeling,"Darjeeling, Darjeeling Pulbazar, Darjeeling, West Bengal, 734101, India",4,Mid-range,Solo,Hotel,"Nature, Culture",Relaxed
+12,Rishikesh,"Rishikesh, Dehradun, Uttarakhand, 249201, India",3,Low,Solo,Hotel,"Nature, Adventure",Packed
+11,Munnar,"Munnar, Devikulam, Idukki, Kerala, 685612, India",5,Mid-range,Couple,Hotel,"Photography, Nature",Relaxed
+10,Jaipur,"Jaipur, Jaipur Municipal Corporation, Jaipur Tehsil, Jaipur, Rajasthan, 302001, India",3,Mid-range,Couple,Hotel,"Photography, Nature",Relaxed
+9,Udaipur,"Udaipur, Girwa Tehsil, Udaipur, Rajasthan, 313001, India",4,Luxury,Couple,Hotel,"Culture, Photography",Relaxed
+8,Jodhpur,"Jodhpur, Jodhpur Tehsil, Jodhpur, Rajasthan, India",3,Low,Friends,Hotel,"Shopping, Culture",Balanced
+7,Coorg,"Kodagu, Karnataka, India",4,Luxury,Couple,Resort,"Food, Nature",Relaxed
+6,Amritsar,"Amritsar, Amritsar I Tahsil, Amritsar, Punjab, 143001, India",2,Mid-range,Family,Hotel,"Culture, Food",Balanced
+5,Shimla,"Shimla, Shimla (urban), Shimla, Himachal Pradesh, 171001, India",3,Low,Solo,Hotel,"Nature, Culture",Relaxed
+4,ladakh,"Ladakh, India",6,Luxury,Couple,Hotel,"Adventure, Photography",Packed
+3,Manali,"Manali, Kullu, Himachal Pradesh, 175131, India",4,Mid-range,Family,Hotel,"Nature, Adventure",Relaxed
+2,Goa,"Goa, India",5,Low,Friends,Hotel,"Food, Nightlife",Balanced
+1,yelahanka,"Yelahanka, Bengaluru, Karnataka, India",5,Low,Solo,Hotel,"Food, Nature, Adventure, Shopping, Nightlife",Relaxed

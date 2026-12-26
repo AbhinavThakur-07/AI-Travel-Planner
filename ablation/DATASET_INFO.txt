@@ -1,0 +1,4 @@
+Prepared from uploaded AI Travel Planner dataset.
+Current model rows found: 34
+Model: openai/gpt-oss-20b
+Input file contains only fields needed for the ablation; no API key is included.
